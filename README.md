@@ -14,12 +14,12 @@ A zero-backend Progressive Web App prototype built with plain HTML, CSS, and Jav
 - Offline caching after first load
 
 ## What it does NOT do
-- No real user accounts
+- No real user accounts (local-only prototype account and sign-in are included)
 - No server/database
 - No real messaging
 - No payments
 - No verified recruiting or opportunity data
-- No collection of sensitive personal information
+- No server-side collection of personal information; demo account/profile data is stored in the browser. Use fictional details and a unique demo password, not real credentials.
 
 ## Run locally
 You can inspect the files directly, but service workers require HTTP/HTTPS. For a local server:
@@ -44,3 +44,10 @@ Edit files in GitHub's web editor or locally, commit changes, and GitHub Pages w
 
 ## Important
 Prototype listings are fictional/demo content. Replace them only with data you have permission to publish. Do not put passwords, API keys, private addresses, financial data, or sensitive information in public source code.
+
+## V1.1 development — December 15, 2026
+- Starting point: the existing November 23 V1 prototype, including Featured Passport summaries.
+- Preserved the current design, navigation, and feature code.
+- Added the account module to offline precaching; scoped cache cleanup to the current deployment and restricted HTML fallback to navigation requests.
+- Use the repository root (index.html); the nested nextstage-prototype-v1 folder is an older snapshot retained unchanged.
+- Browser acceptance testing is still required. This branch is not a production release.
